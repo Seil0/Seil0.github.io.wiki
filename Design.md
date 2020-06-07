@@ -9,6 +9,6 @@ If it's supported by a service/website, mosad.xyz sites should use theming to fo
 |primary       |#009688|#009688|
 |accent        |#009688|#009688|
 |themeprimary  |#f5f5f5|#000000|
-|themesecondary|#ffffff|#212121|
+|themesecondary|#ffffff|#303030|
 |textprimary   |#000000|#ffffff|
 |textsecondary |#818181|#c0c0c0|
