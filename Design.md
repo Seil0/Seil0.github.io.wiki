@@ -8,7 +8,7 @@ If it's supported by a service/website, mosad.xyz sites should use theming to fo
 |--------------|-------|-------|
 |primary       |#009688|#009688|
 |accent        |#009688|#009688|
-|themeprimary  |#f5f5f5|#050505|
+|themeprimary  |#f5f5f5|#000000|
 |themesecondary|#ffffff|#212121|
-|textprimary   |#212121|#eeeeee|
-|textsecondary |#616161|#e0e0e0|
+|textprimary   |#000000|#ffffff|
+|textsecondary |#818181|#c0c0c0|
